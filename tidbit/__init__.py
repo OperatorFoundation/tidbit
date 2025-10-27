@@ -10,6 +10,7 @@ __version__ = '0.1.0'
 from .types import Enum, Integer, Float, Mode, Structure, Conditional, Text
 from .codec import encode_message, decode_message, calculate_mode_size, to_binary, from_binary
 from .modes import MODES
+from .session import TidbitSession, ModeTransition, ControlAction, SessionState, SessionParticipant
 
 __all__ = [
     # Types
@@ -28,4 +29,10 @@ __all__ = [
     'from_binary',
     # Mode library
     'MODES',
+    # Session management
+    'TidbitSession',
+    'ModeTransition',
+    'ControlAction',
+    'SessionState',
+    'SessionParticipant',
 ]

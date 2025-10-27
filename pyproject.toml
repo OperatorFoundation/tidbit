@@ -22,7 +22,7 @@ classifiers = [
 ]
 
 dependencies = [
-    "textual>=0.47.0",
+    "blessed>=1.20.0",
 ]
 
 [project.optional-dependencies]
@@ -34,7 +34,7 @@ dev = [
 
 [project.scripts]
 tidbit = "tidbit.cli:main"
-tidbit-tui = "tidbit.tui:main"
+tidbit-tui = "tidbit.tui_blessed:main"
 
 [build-system]
 requires = ["hatchling"]
